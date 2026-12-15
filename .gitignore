@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+path-report.html
+my-capture.json
+my-report.html

@@ -1,0 +1,19 @@
+{
+  "label": "Fictional office path",
+  "hops": [
+    {"ttl": 1, "probes": [
+      {"address": "192.0.2.1", "rtt_ms": 0.84},
+      {"address": "192.0.2.1", "rtt_ms": 0.92}, null
+    ]},
+    {"ttl": 2, "probes": [null, null, null]},
+    {"ttl": 4, "probes": [
+      {"address": "198.51.100.7", "rtt_ms": 12.3}, null,
+      {"address": "198.51.100.8", "rtt_ms": 11.9}
+    ]},
+    {"ttl": 5, "probes": [
+      {"address": "203.0.113.19", "rtt_ms": 15.2},
+      {"address": "203.0.113.19", "rtt_ms": 14.8},
+      {"address": "203.0.113.19", "rtt_ms": 15.1}
+    ]}
+  ]
+}
